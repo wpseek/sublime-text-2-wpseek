@@ -12818,12 +12818,20 @@
 			"contents": "wp_normalize_state_preset_vars( ${1:\\$value} )"
 		},
 		{
+			"trigger": "wp_get_spacing_classes_and_styles",
+			"contents": "wp_get_spacing_classes_and_styles( ${1:\\$block_attributes} )"
+		},
+		{
 			"trigger": "wp_apply_spacing_support",
 			"contents": "wp_apply_spacing_support( ${1:\\$block_type}${2:, \\$block_attributes} )"
 		},
 		{
 			"trigger": "wp_register_spacing_support",
 			"contents": "wp_register_spacing_support( ${1:\\$block_type} )"
+		},
+		{
+			"trigger": "wp_get_shadow_classes_and_styles",
+			"contents": "wp_get_shadow_classes_and_styles( ${1:\\$block_attributes} )"
 		},
 		{
 			"trigger": "wp_apply_shadow_support",
@@ -13010,6 +13018,10 @@
 			"contents": "wp_register_custom_classname_support( ${1:\\$block_type} )"
 		},
 		{
+			"trigger": "wp_get_color_classes_and_styles",
+			"contents": "wp_get_color_classes_and_styles( ${1:\\$block_attributes} )"
+		},
+		{
 			"trigger": "wp_apply_colors_support",
 			"contents": "wp_apply_colors_support( ${1:\\$block_type}${2:, \\$block_attributes} )"
 		},
@@ -13020,6 +13032,10 @@
 		{
 			"trigger": "wp_has_border_feature_support",
 			"contents": "wp_has_border_feature_support( ${1:\\$block_type}${2:, \\$feature}${3:, \\$default_value = false} )"
+		},
+		{
+			"trigger": "wp_get_border_classes_and_styles",
+			"contents": "wp_get_border_classes_and_styles( ${1:\\$block_attributes} )"
 		},
 		{
 			"trigger": "wp_apply_border_support",
@@ -13060,6 +13076,10 @@
 		{
 			"trigger": "wp_render_background_support",
 			"contents": "wp_render_background_support( ${1:\\$block_content}${2:, \\$block} )"
+		},
+		{
+			"trigger": "wp_get_background_classes_and_styles",
+			"contents": "wp_get_background_classes_and_styles( ${1:\\$block_attributes} )"
 		},
 		{
 			"trigger": "wp_register_background_support",
@@ -13572,6 +13592,10 @@
 		{
 			"trigger": "maybe_create_table",
 			"contents": "maybe_create_table( ${1:\\$table_name}${2:, \\$create_ddl} )"
+		},
+		{
+			"trigger": "wp_delete_inactive_widgets",
+			"contents": "wp_delete_inactive_widgets()"
 		},
 		{
 			"trigger": "wp_widgets_access_body_class",
