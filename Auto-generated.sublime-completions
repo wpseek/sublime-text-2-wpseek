@@ -7778,6 +7778,14 @@
 			"contents": "cache_javascript_headers()"
 		},
 		{
+			"trigger": "wp_remove_cookie",
+			"contents": "wp_remove_cookie( ${1:\\$name}${2:, \\$options = array()} )"
+		},
+		{
+			"trigger": "wp_set_cookie",
+			"contents": "wp_set_cookie( ${1:\\$name}${2:, \\$value}${3:, \\$options = array()} )"
+		},
+		{
 			"trigger": "nocache_headers",
 			"contents": "nocache_headers()"
 		},
@@ -13624,6 +13632,10 @@
 		{
 			"trigger": "wp_list_widgets",
 			"contents": "wp_list_widgets()"
+		},
+		{
+			"trigger": "wp_get_authorize_application_redirect_url_display",
+			"contents": "wp_get_authorize_application_redirect_url_display( ${1:\\$url} )"
 		},
 		{
 			"trigger": "wp_is_authorize_application_redirect_url_valid",
