@@ -6514,6 +6514,10 @@
 			"contents": "wp_remote_retrieve_headers( ${1:\\$response} )"
 		},
 		{
+			"trigger": "wp_remote_request_multiple",
+			"contents": "wp_remote_request_multiple( ${1:\\$requests}${2:, \\$options = array()} )"
+		},
+		{
 			"trigger": "wp_remote_head",
 			"contents": "wp_remote_head( ${1:\\$url}${2:, \\$args = array()} )"
 		},
@@ -6528,6 +6532,10 @@
 		{
 			"trigger": "wp_remote_request",
 			"contents": "wp_remote_request( ${1:\\$url}${2:, \\$args = array()} )"
+		},
+		{
+			"trigger": "wp_safe_remote_request_multiple",
+			"contents": "wp_safe_remote_request_multiple( ${1:\\$requests}${2:, \\$options = array()} )"
 		},
 		{
 			"trigger": "wp_safe_remote_head",
