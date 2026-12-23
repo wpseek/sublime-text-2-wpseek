@@ -10182,6 +10182,14 @@
 			"contents": "wp_update_comment_count_now( ${1:\\$post_id} )"
 		},
 		{
+			"trigger": "wp_get_excluded_comment_types_where_clause",
+			"contents": "wp_get_excluded_comment_types_where_clause( ${1:\\$table_alias = null} )"
+		},
+		{
+			"trigger": "wp_get_default_excluded_comment_types",
+			"contents": "wp_get_default_excluded_comment_types()"
+		},
+		{
 			"trigger": "wp_update_comment_count",
 			"contents": "wp_update_comment_count( ${1:\\$post_id}${2:, \\$do_deferred = false} )"
 		},
@@ -15676,6 +15684,14 @@
 		{
 			"trigger": "verify_file_md5",
 			"contents": "verify_file_md5( ${1:\\$filename}${2:, \\$expected_md5} )"
+		},
+		{
+			"trigger": "_wp_handle_download_response",
+			"contents": "_wp_handle_download_response( ${1:\\$response}${2:, \\$tmpfname}${3:, \\$url}${4:, \\$signature_verification = false} )"
+		},
+		{
+			"trigger": "download_url_multiple",
+			"contents": "download_url_multiple( ${1:\\$urls}${2:, \\$timeout = 300}${3:, \\$signature_verification = false} )"
 		},
 		{
 			"trigger": "download_url",
