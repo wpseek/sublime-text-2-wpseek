@@ -16338,6 +16338,10 @@
 			"contents": "wp_ajax_delete_plugin()"
 		},
 		{
+			"trigger": "wp_ajax_update_plugins",
+			"contents": "wp_ajax_update_plugins()"
+		},
+		{
 			"trigger": "wp_ajax_update_plugin",
 			"contents": "wp_ajax_update_plugin()"
 		},
@@ -16352,6 +16356,18 @@
 		{
 			"trigger": "wp_ajax_delete_theme",
 			"contents": "wp_ajax_delete_theme()"
+		},
+		{
+			"trigger": "wp_ajax_update_themes",
+			"contents": "wp_ajax_update_themes()"
+		},
+		{
+			"trigger": "_wp_ajax_send_bulk_upgrade_response",
+			"contents": "_wp_ajax_send_bulk_upgrade_response( ${1:\\$type}${2:, \\$entries}${3:, \\$upgrade_results}${4:, \\$upgrader}${5:, \\$skin}${6:, \\$fallback_error_message}${7:, \\$get_new_version} )"
+		},
+		{
+			"trigger": "_wp_ajax_format_upgrader_error",
+			"contents": "_wp_ajax_format_upgrader_error( ${1:\\$error} )"
 		},
 		{
 			"trigger": "wp_ajax_update_theme",
