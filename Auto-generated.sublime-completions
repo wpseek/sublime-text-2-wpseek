@@ -7366,6 +7366,18 @@
 			"contents": "_cleanup_header_comment( ${1:\\$str} )"
 		},
 		{
+			"trigger": "_wp_parse_timezone_offset_choice",
+			"contents": "_wp_parse_timezone_offset_choice( ${1:\\$choice} )"
+		},
+		{
+			"trigger": "_wp_get_timezone_offset_choice",
+			"contents": "_wp_get_timezone_offset_choice( ${1:\\$offset} )"
+		},
+		{
+			"trigger": "_wp_get_timezone_offset_choices",
+			"contents": "_wp_get_timezone_offset_choices()"
+		},
+		{
 			"trigger": "wp_timezone_choice",
 			"contents": "wp_timezone_choice( ${1:\\$selected_zone}${2:, \\$locale = null} )"
 		},
