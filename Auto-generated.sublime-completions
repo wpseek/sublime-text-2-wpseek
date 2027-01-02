@@ -10386,6 +10386,34 @@
 			"contents": "get_comment_statuses()"
 		},
 		{
+			"trigger": "get_comment_type_labels",
+			"contents": "get_comment_type_labels( ${1:\\$comment_type_object} )"
+		},
+		{
+			"trigger": "comment_type_exists",
+			"contents": "comment_type_exists( ${1:\\$comment_type} )"
+		},
+		{
+			"trigger": "get_comment_types",
+			"contents": "get_comment_types( ${1:\\$args = array()}${2:, \\$output = 'names'}${3:, \\$operator = 'and'} )"
+		},
+		{
+			"trigger": "get_comment_type_object",
+			"contents": "get_comment_type_object( ${1:\\$comment_type} )"
+		},
+		{
+			"trigger": "unregister_comment_type",
+			"contents": "unregister_comment_type( ${1:\\$comment_type} )"
+		},
+		{
+			"trigger": "register_comment_type",
+			"contents": "register_comment_type( ${1:\\$comment_type}${2:, \\$args = array()} )"
+		},
+		{
+			"trigger": "create_initial_comment_types",
+			"contents": "create_initial_comment_types()"
+		},
+		{
 			"trigger": "get_comments",
 			"contents": "get_comments( ${1:\\$args = ''} )"
 		},
